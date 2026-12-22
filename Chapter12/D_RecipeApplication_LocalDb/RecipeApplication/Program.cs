@@ -57,7 +57,7 @@ routes.MapDelete("/{id}", async (int id, RecipeService service) =>
     return Results.NoContent();
 })
     .WithSummary("Delete recipe")
-    .Produces(201);
+    .Produces(204);
 
 routes.MapPut("/{id}", async (int id, UpdateRecipeCommand input, RecipeService service) =>
 {
